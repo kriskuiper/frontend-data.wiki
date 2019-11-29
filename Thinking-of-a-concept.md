@@ -16,13 +16,15 @@ I find this to be a very interesting concept because you can find all sorts of i
 
 ## Design journey
 I started out with sketching some very simple and rough sketches of what the interface should look like:
-
+![Sketch1](assets/sketch-0.jpg)
+![Sketch2](assets/sketch-1.jpg)
+![Sketch3](assets/sketch-2.jpg)
+![Sketch4](assets/sketch-4.jpg)
 
 After that I made a digital design (still based on the earlier idea that centuries would be used\*):
-
+![Digital design](assets/home-2.png)
 
 > \* I later discussed with Danny that it maybe would be more interesting to use object type (i.e. weapons) as a filter.
 
 In the end I decided to go for more of a dark-ish design so it wouldn't be so sore on the eyes and it just looked a lot better:
-
-![Current home page](assets/home.png])
+![Current home page](assets/home.png)
