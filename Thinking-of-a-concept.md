@@ -28,3 +28,5 @@ After that I made a digital design (still based on the earlier idea that centuri
 
 In the end I decided to go for more of a dark-ish design so it wouldn't be so sore on the eyes and it just looked a lot better:
 ![Current home page](assets/home.png)
+
+[Next: Cleaning the data](https://github.com/kriskuiper/frontend-data/wiki/Cleaning-the-data)

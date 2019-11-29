@@ -115,3 +115,5 @@ function updateDots(data) {
     return circles
 }
 ```
+
+[Next: Rendering the bar chart](https://github.com/kriskuiper/frontend-data/wiki/Rendering-the-bar-chart)

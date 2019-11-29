@@ -21,4 +21,4 @@ return data
     })
 ```
 
-[Next: Plotting static datapoints onto Mapbox]()
+[Next: Rendering dots on a Mapbox map](https://github.com/kriskuiper/frontend-data/wiki/Rendering-dots-on-a-Mapbox-map)

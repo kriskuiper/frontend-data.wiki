@@ -99,3 +99,5 @@ I then consulted Robbert and Wiebe for a solution, they said that it could be th
 ```
 
 As you can see I use `Date.now()` to generate a unique suffix for every object since just using `d.name (i.e. islamitisch) - d.amount (i.e. 1)` wasn't enough. They could be the same at some point. Using `Date.now()` (thanks Robbert) solves this solution since `Date.now()` is unique every millisecond. Now D3 knows just how what to do with every DOM node.
+
+[Next: Connecting the two datavisualizations](https://github.com/kriskuiper/frontend-data/wiki/Connecting-two-datavisualizations)

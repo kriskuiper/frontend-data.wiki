@@ -132,3 +132,5 @@ export default function(religions) {
 		})
 }
 ```
+
+[Next: Implementing Mapbox](https://github.com/kriskuiper/frontend-data/wiki/Implementing-mapbox)
