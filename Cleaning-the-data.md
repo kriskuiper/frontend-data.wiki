@@ -36,7 +36,7 @@ If an item.countryLabel does not exist it will just return undefined
 ## Perfect the data by adding more specific coordinates
 When running this I found that the lat and long from the database were not so specific. 
 
-To be sure that the coordinates were perfect and in the middle of each country I decided to search for a dataset with all those lat and long values per country. I found one at [Google]() (yeah, really). I had to parse that csv file to json using d3 so I could use it in the project:
+To be sure that the coordinates were perfect and in the middle of each country I decided to search for a dataset with all those lat and long values per country. I found one at [Google](https://developers.google.com/public-data/docs/canonical/countries_csv) (yeah, really). I had to parse that csv file to json using d3 so I could use it in the project:
 
 ```js
 export default function() {

@@ -1,6 +1,6 @@
 To let the total visualization work I had to combine two vizzes together. When the user clicks a dot on the map, the barchart had to update. You can read all about the seperate update patterns here:
-* [Barchart update pattern]()
-* [Circles update pattern]()
+* [Barchart update pattern](https://github.com/kriskuiper/frontend-data/wiki/Rendering-the-bar-chart)
+* [Circles update pattern](https://github.com/kriskuiper/frontend-data/wiki/Rendering-dots-on-a-Mapbox-map)
 
 ## Adding a click handler to the circles
 You can easily add event listeners and handlers to a dom node using the d3 `.on` method:
